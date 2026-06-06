@@ -1,0 +1,103 @@
+header{
+    background-color: blue;
+    color:black;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 3px solid #26a6d4;
+}
+
+header .logo{
+    max-height: 100px;
+    margin-bottom: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header h1{
+letter-spacing: 5px;
+font-size: 2.8rem;
+margin: 0;
+text-transform: uppercase;
+}
+
+header p{
+    color: #15d10b;
+    font-style: italic;
+    font-size: 1.3rem;
+    margin-top: 5px;
+}
+
+body{
+    color: rgba(255, 255, 255, 0.953);
+    background-color: black!important;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0px;
+    line-height: 1.6;
+}
+
+main{
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section{
+    background-color: #333;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #26a6d4;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.7);
+    overflow: hidden;
+}
+
+section h2{
+    color: #4cd30d;
+    margin-top: 0;
+    border-bottom: 1px solid #26a6d4;
+    padding-bottom: 10px;
+}
+
+section p{
+   color: rgba(255, 255, 255, 0.953) 
+}
+
+section img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #26a6d4;
+    border-radius: 4px;
+}
+
+#carouselExample{
+    margin: 0 auto;
+    max-width: 50%;
+}
+
+
+
+
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: #aaa;
+    font-size: 0.9rem;
+    border-top: 1px solid #26a6d4;
+    margin-top: 50px;
+}
+
+footer ul{
+    list-style-type: none;
+    color:aquamarine;
+    padding-left: 20px;
+}
+
+footer ul li{
+    margin-bottom: 10px;
+}
